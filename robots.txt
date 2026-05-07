@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://greater-london-2026-q2-01-650-zeabur.zeabur.app/sitemap.xml
+Sitemap: https://greater-london-2026-q2-01-650.zeabur.app/sitemap.xml
